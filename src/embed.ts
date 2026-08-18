@@ -9,7 +9,7 @@ const client = new OpenAI({
   },
 });
 
-export async function embedd(input: string): Promise<number[]> {
+export async function embed(input: string): Promise<number[]> {
   const response = await client.embeddings.create({
     model: readKeyOrThrow("OPENAI_EMBEDDING_MODEL"),
     input: input,

@@ -1,5 +1,5 @@
 import { Command } from "commander";
-import { embedd } from "./embedd.js";
+import { embed } from "./embed.js";
 
 const program = new Command();
 
@@ -9,7 +9,7 @@ program
   .version("1.0.0")
   .argument("<text>", "text to be embedded")
   .action(async (text: string) => {
-    const embeddings = await embedd(text);
+    const embeddings = await embed(text);
     console.log(JSON.stringify(embeddings, null, 4));
   });
 
