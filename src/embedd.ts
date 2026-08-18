@@ -7,9 +7,6 @@ const client = new OpenAI({
   defaultQuery: {
     "api-version": readKeyOrThrow("OPENAI_API_VERSION"),
   },
-  defaultHeaders: {
-    "api-key": readKeyOrThrow("OPENAI_API_KEY"),
-  },
 });
 
 export async function embedd(input: string): Promise<number[]> {
