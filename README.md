@@ -6,8 +6,15 @@ prints the returned embedding vector.
 
 ## Setup
 
+### Install dependencies
+
 ```bash
-pnpm install
+[npm/pnpm/yarn/bun] install
+```
+### Configure environment
+Copy the env example
+
+```bash
 cp .env.example .env
 ```
 
@@ -23,7 +30,7 @@ OPENAI_EMBEDDING_MODEL=your-openai-embedding-model
 ## Run
 
 ```bash
-pnpm run embed "hello world"
+[npm/npm/yarn/bun] run embed "hello world"
 ```
 
 The program prints only the embedding vector, for example:
